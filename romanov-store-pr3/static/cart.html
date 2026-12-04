@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Корзина — ROMANOV STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="./img/logo-gothic.png" alt="RG — Romanov Georgii">
+        <span>ROMANOV GEORGII</span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+    </nav>
+    <div class="header-actions">
+        <button class="login-btn" id="login-open" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span class="login-label">Войти</span>
+        </button>
+        <a class="icon-btn cart-icon" href="cart.html" aria-label="Корзина" hidden aria-current="page">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            <span class="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+    <main>
+        <h1>Корзина</h1>
+
+        <div id="cart-content">
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Товар</th>
+                        <th>Размер</th>
+                        <th>Кол-во</th>
+                        <th>Цена</th>
+                        <th>Сумма</th>
+                        <th><span class="sr">Действие</span></th>
+                    </tr>
+                </thead>
+                <tbody id="cart-body">
+                    <tr>
+                        <td>Футболка базовая белая</td>
+                        <td>48 (L)</td>
+                        <td>2</td>
+                        <td>990 ₽</td>
+                        <td>1 980 ₽</td>
+                        <td><button type="button" class="link-btn">Убрать</button></td>
+                    </tr>
+                    <tr>
+                        <td>Худи хлопковое серое</td>
+                        <td>48 (L)</td>
+                        <td>1</td>
+                        <td>3 290 ₽</td>
+                        <td>3 290 ₽</td>
+                        <td><button type="button" class="link-btn">Убрать</button></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="4">Итого</th>
+                        <td id="cart-total">5 270 ₽</td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <p>
+            <a class="btn" href="catalog.html">Продолжить покупки</a>
+            <button type="button" class="btn" id="checkout">Оформить заказ</button>
+        </p>
+        <p id="checkout-status" class="muted" aria-live="polite">Заказ оформляется через форму обратной связи внизу страницы — без подключения платёжной системы.</p>
+        </div>
+
+        <div id="cart-gate" class="cart-gate" hidden>
+            <p>Корзина доступна после входа в аккаунт.</p>
+            <button type="button" class="btn" id="cart-login">Войти</button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+        <section class="footer-col">
+            <h2>ROMANOV STORE</h2>
+            <p>Одежда для тех, кто выбирает ночь.</p>
+            </nav>
+        </section>
+        <section class="footer-col">
+            <h2>Контакты</h2>
+            <address>
+                <p>г. Санкт-Петербург, ул. Каменоостровская, д. 10</p>
+                <p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                <p>Почта: <a href="mailto:shop@romanov.example">shop@romanov.example</a></p>
+            </address>
+            <p>Режим работы: ежедневно с 10:00 до 21:00.</p>
+        </section>
+    </div>
+    <p class="footer-copy">© 2026 Магазин одежды ROMANOV STORE. Все права защищены.</p>
+</footer>
+</body>
+</html>

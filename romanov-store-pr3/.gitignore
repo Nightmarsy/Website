@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+store.db
+.DS_Store

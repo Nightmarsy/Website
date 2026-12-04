@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Карго-брюки чёрные — ROMANOV STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="./img/logo-gothic.png" alt="RG — Romanov Georgii">
+        <span>ROMANOV GEORGII</span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+    </nav>
+    <div class="header-actions">
+        <button class="login-btn" id="login-open" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span class="login-label">Войти</span>
+        </button>
+        <a class="icon-btn cart-icon" href="cart.html" aria-label="Корзина" hidden>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            <span class="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+    <main>
+        <article class="product">
+            <div class="product-gallery" data-gallery>
+                <button class="gallery-main" type="button" aria-label="Открыть изображение товара">
+                    <img class="gallery-main-image" src="img/product-views/05/view-1.jpg" alt="Карго-брюки чёрные — ракурс 1">
+                </button>
+                <div class="gallery-thumbs" role="list" aria-label="Ракурсы товара">
+                    <button class="gallery-thumb is-active" type="button" data-view="1" aria-label="Ракурс 1">
+                        <img src="img/product-views/05/view-1.jpg" alt="Ракурс 1">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-view="2" aria-label="Ракурс 2">
+                        <img src="img/product-views/05/view-2.jpg" alt="Ракурс 2">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-view="3" aria-label="Ракурс 3">
+                        <img src="img/product-views/05/view-3.jpg" alt="Ракурс 3">
+                    </button>
+                    <button class="gallery-thumb" type="button" data-view="4" aria-label="Ракурс 4">
+                        <img src="img/product-views/05/view-4.jpg" alt="Ракурс 4">
+                    </button>
+                </div>
+            </div>
+            <div>
+                <h1>Карго-брюки чёрные</h1>
+                <p class="muted">Категория: Брюки</p>
+                <p class="price big" data-rub="4790">4 790 ₽</p>
+                <p>Широкие чёрные карго с объёмными карманами, металлическими кольцами и стропами. Средняя посадка, длинная штанина.</p>
+
+                <h2>Характеристики</h2>
+                <ul>
+                    <li>Состав: Хлопок 100%</li>
+                    <li>Фурнитура: металл, цвет оксид</li>
+                    <li>Страна производства: Россия</li>
+                    <li>Уход: стирка при 30 °C</li>
+                </ul>
+
+                <p>
+                    <label>
+                        Размер
+                        <select id="size">
+                            <option value="44 (S)">44 (S)</option>
+                            <option value="46 (M)">46 (M)</option>
+                            <option value="48 (L)">48 (L)</option>
+                            <option value="50 (XL)">50 (XL)</option>
+                            <option value="52 (XXL)">52 (XXL)</option>
+                        </select>
+                    </label>
+                </p>
+                <p>
+                    <button type="button" id="add" class="btn" data-id="5" data-name="Карго-брюки чёрные" data-price="4790">В корзину</button>
+                    <span id="added" class="muted" aria-live="polite"></span>
+                </p>
+            </div>
+        </article>
+
+        <section>
+            <h2>Таблица соответствия размеров</h2>
+            <p>Обхват талии измеряется по линии пояса, сантиметровая лента идёт горизонтально.</p>
+            <div class="table-wrap">
+                <table id="size-table">
+                    <thead>
+                        <tr>
+                            <th>Российский размер</th>
+                            <th>Международный</th>
+                            <th>Обхват талии, см</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-min="74" data-max="78">
+                            <td>44</td>
+                            <td>S</td>
+                            <td>74–78</td>
+                        </tr>
+                        <tr data-min="80" data-max="84">
+                            <td>46</td>
+                            <td>M</td>
+                            <td>80–84</td>
+                        </tr>
+                        <tr data-min="86" data-max="90">
+                            <td>48</td>
+                            <td>L</td>
+                            <td>86–90</td>
+                        </tr>
+                        <tr data-min="92" data-max="96">
+                            <td>50</td>
+                            <td>XL</td>
+                            <td>92–96</td>
+                        </tr>
+                        <tr data-min="98" data-max="102">
+                            <td>52</td>
+                            <td>XXL</td>
+                            <td>98–102</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                <label>
+                    Подобрать размер: обхват талии, см
+                    <input type="number" id="chest" min="60" max="120">
+                </label>
+            </p>
+            <p><button type="button" id="find" class="btn">Подобрать</button></p>
+            <p id="size-result" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+        <section class="footer-col">
+            <h2>ROMANOV STORE</h2>
+            <p>Одежда для тех, кто выбирает ночь.</p>
+        </section>
+        <section class="footer-col">
+            <h2>Контакты</h2>
+            <address>
+                <p>г. Санкт-Петербург, ул. Каменоостровская, д. 10</p>
+                <p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                <p>Почта: <a href="mailto:shop@romanov.example">shop@romanov.example</a></p>
+            </address>
+            <p>Режим работы: ежедневно с 10:00 до 21:00.</p>
+        </section>
+    </div>
+    <p class="footer-copy">© 2026 Магазин одежды ROMANOV STORE. Все права защищены.</p>
+</footer>
+</body>
+</html>

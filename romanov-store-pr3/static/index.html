@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная — ROMANOV STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="./img/logo-gothic.png" alt="RG — Romanov Georgii">
+        <span>ROMANOV GEORGII</span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+        <a href="index.html" aria-current="page">Главная</a>
+        <a href="catalog.html">Каталог</a>
+    </nav>
+    <div class="header-actions">
+        <button class="login-btn" id="login-open" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span class="login-label">Войти</span>
+        </button>
+        <a class="icon-btn cart-icon" href="cart.html" aria-label="Корзина" hidden>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            <span class="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+    <main>
+        <section class="hero">
+            <h1>Одежда для тех, кто выбирает ночь</h1>
+            <p>
+                ROMANOV GEORGII — тёмная эстетика, свободные силуэты и вещи с характером. Коллекция построена вокруг чёрного, фактуры и графики.
+            </p>
+            <p><a class="btn" href="catalog.html">Перейти в каталог</a></p>
+        </section>
+
+        <section>
+            <h2>Подборка недели</h2>
+            <div class="grid" id="featured-list">
+                <article class="card" data-cat="hoodies" data-price="4990" data-name="Худи gothic чёрное">
+                    <a href="product-1.html">
+                        <img src="img/product-views/01/view-1.jpg" alt="Худи gothic чёрное" loading="lazy">
+                    </a>
+                    <h3><a href="product-1.html">Худи gothic чёрное</a></h3>
+                    <p class="muted">Худи</p>
+                    <p class="price" data-rub="4990">4 990 ₽</p>
+                </article>
+                <article class="card" data-cat="tshirts" data-price="2490" data-name="Футболка gothic чёрная">
+                    <a href="product-3.html">
+                        <img src="img/graphic-tee.jpg" alt="Футболка gothic чёрная" loading="lazy">
+                    </a>
+                    <h3><a href="product-3.html">Футболка gothic чёрная</a></h3>
+                    <p class="muted">Футболки</p>
+                    <p class="price" data-rub="2490">2 490 ₽</p>
+                </article>
+                <article class="card" data-cat="pants" data-price="4790" data-name="Карго-брюки чёрные">
+                    <a href="product-5.html">
+                        <img src="img/cargo-pants.jpg" alt="Карго-брюки чёрные" loading="lazy">
+                    </a>
+                    <h3><a href="product-5.html">Карго-брюки чёрные</a></h3>
+                    <p class="muted">Брюки</p>
+                    <p class="price" data-rub="4790">4 790 ₽</p>
+                </article>
+                <article class="card" data-cat="jackets" data-price="8990" data-name="Пуховик чёрный">
+                    <a href="product-7.html">
+                        <img src="img/puffer-jacket.jpg" alt="Пуховик чёрный" loading="lazy">
+                    </a>
+                    <h3><a href="product-7.html">Пуховик чёрный</a></h3>
+                    <p class="muted">Куртки</p>
+                    <p class="price" data-rub="8990">8 990 ₽</p>
+                </article>
+                <article class="card" data-cat="tshirts" data-price="2490" data-name="Футболка gothic кремовая">
+                    <a href="product-4.html">
+                        <img src="img/product-views/04/view-1.jpg" alt="Футболка gothic кремовая" loading="lazy">
+                    </a>
+                    <h3><a href="product-4.html">Футболка gothic кремовая</a></h3>
+                    <p class="muted">Футболки</p>
+                    <p class="price" data-rub="2490">2 490 ₽</p>
+                </article>
+                <article class="card" data-cat="jackets" data-price="9290" data-name="Пуховик бордовый">
+                    <a href="product-8.html">
+                        <img src="img/product-views/08/view-1.jpg" alt="Пуховик бордовый" loading="lazy">
+                    </a>
+                    <h3><a href="product-8.html">Пуховик бордовый</a></h3>
+                    <p class="muted">Куртки</p>
+                    <p class="price" data-rub="9290">9 290 ₽</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+        <section class="footer-col">
+            <h2>ROMANOV STORE</h2>
+            <p>Одежда для тех, кто выбирает ночь.</p>
+        </section>
+        <section class="footer-col">
+            <h2>Контакты</h2>
+            <address>
+                <p>г. Санкт-Петербург, ул. Каменоостровская, д. 10</p>
+                <p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                <p>Почта: <a href="mailto:shop@romanov.example">shop@romanov.example</a></p>
+            </address>
+            <p>Режим работы: ежедневно с 10:00 до 21:00.</p>
+        </section>
+    </div>
+    <p class="footer-copy">© 2026 Магазин одежды ROMANOV STORE. Все права защищены.</p>
+</footer>
+</body>
+</html>
