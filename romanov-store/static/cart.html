@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Корзина — ROMANOV STORE</title>
+    <link rel="stylesheet" href="style.css?v=4">
+    <script src="app.js?v=4" defer></script>
+</head>
+<body>
+    <header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="./img/logo-gothic.png" alt="RG — Romanov Georgii">
+        <span>ROMANOV GEORGII</span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a class="orders-link" href="orders.html" hidden>Мои заказы</a>
+    </nav>
+    <div class="header-actions">
+        <button class="login-btn" id="login-open" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span class="login-label">Войти</span>
+        </button>
+        <a class="icon-btn cart-icon" href="cart.html" aria-label="Корзина" hidden aria-current="page">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            <span class="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+    <main>
+        <h1>Корзина</h1>
+
+        <noscript><p class="muted">Для работы корзины нужен включённый JavaScript.</p></noscript>
+
+        <div id="cart-content">
+            <div class="table-wrap">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Товар</th>
+                            <th>Размер</th>
+                            <th>Кол-во</th>
+                            <th>Цена</th>
+                            <th>Сумма</th>
+                            <th><span class="sr">Действие</span></th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-body"></tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="4">Итого</th>
+                            <td id="cart-total"></td>
+                            <td></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <form id="checkout-form" class="checkout-form" novalidate hidden>
+                <h2>Оформление заказа</h2>
+                <div class="field">
+                    <label for="co-address">Адрес доставки</label>
+                    <textarea id="co-address" name="address" rows="2" autocomplete="street-address" placeholder="Город, улица, дом, квартира"></textarea>
+                    <span class="field-error" id="co-address-err" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                    <label for="co-phone">Телефон</label>
+                    <input id="co-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00">
+                    <span class="field-error" id="co-phone-err" aria-live="polite"></span>
+                </div>
+                <div class="cart-actions">
+                    <button type="submit" class="btn" id="checkout">Оформить заказ</button>
+                    <button type="button" class="btn ghost" id="clear-cart">Очистить корзину</button>
+                </div>
+            </form>
+
+            <div class="cart-actions">
+                <a class="btn ghost" href="catalog.html">Продолжить покупки</a>
+                <a class="btn ghost orders-link" href="orders.html" hidden>Мои заказы</a>
+            </div>
+            <p id="checkout-status" class="muted" aria-live="polite">Заказ сохраняется в базе данных магазина, без подключения платёжной системы.</p>
+        </div>
+
+        <div id="cart-gate" class="cart-gate" hidden>
+            <p>Корзина доступна после входа в аккаунт.</p>
+            <button type="button" class="btn" id="cart-login">Войти</button>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+        <section class="footer-col">
+            <h2>ROMANOV STORE</h2>
+            <p>Одежда для тех, кто выбирает ночь.</p>
+            <nav class="footer-links" aria-label="Ссылки в подвале">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a class="cart-link" href="cart.html" hidden>Корзина</a>
+                <a class="orders-link" href="orders.html" hidden>Мои заказы</a>
+            </nav>
+        </section>
+        <section class="footer-col">
+            <h2>Контакты</h2>
+            <address>
+                <p>г. Санкт-Петербург, ул. Каменоостровская, д. 10</p>
+                <p>Телефон: <a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                <p>Почта: <a href="mailto:shop@romanov.example">shop@romanov.example</a></p>
+            </address>
+            <p>Режим работы: ежедневно с 10:00 до 21:00.</p>
+        </section>
+        <section class="footer-col">
+            <h2>Написать нам</h2>
+            <form id="feedback" class="feedback" novalidate>
+                <label>Имя<input type="text" name="name" required minlength="2" autocomplete="name"></label>
+                <label>Почта<input type="email" name="email" required autocomplete="email"></label>
+                <label>Сообщение<textarea name="msg" rows="3" required minlength="10"></textarea></label>
+                <button type="submit" class="footer-send">Отправить</button>
+                <p id="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </div>
+    <p class="footer-copy">© 2026 Магазин одежды ROMANOV STORE. Все права защищены.</p>
+</footer>
+</body>
+</html>
